@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-bullish: #3fb950;
+  --color-bearish: #f85149;
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-surface-dim: var(--surface-dim);
+  --color-border-subtle: var(--border-subtle);
+  --color-text-muted: var(--text-muted);
+  --color-accent: var(--accent);
+}
+
+/* ── Dark theme (default) ── */
+:root,
+[data-theme="dark"] {
+  --bg:                       #0d1117;
+  --fg:                       #e0e2ec;
+  --surface-container:        #1c2027;
+  --surface-container-low:    #181c22;
+  --surface-container-highest:#32353c;
+  --surface-dim:              #10131a;
+  --border-subtle:            rgba(255,255,255,0.1);
+  --text-muted:               rgba(255,255,255,0.4);
+  --accent:                   #388bfd;
+
+  /* component tokens */
+  --header-bg:    #10131a;
+  --sidebar-bg:   #10131a;
+  --card-bg:      #161b22;
+  --card-bg-alt:  #1c2027;
+  --input-bg:     #0b0e15;
+  --hairline:     rgba(255,255,255,0.1);
+  --nav-active-bg:#aac7ff1a;
+  --nav-active-fg:#aac7ff;
+  --nav-idle-fg:  #c1c6d6;
+  --bottom-nav-bg:#1c2027;
+  --toggle-track: #1c2027;
+  --toggle-thumb: #aac7ff;
+}
+
+/* ── Light theme ── */
+[data-theme="light"] {
+  --bg:                       #f4f6fb;
+  --fg:                       #0d1117;
+  --surface-container:        #ffffff;
+  --surface-container-low:    #eef1f8;
+  --surface-container-highest:#dde2ef;
+  --surface-dim:              #e8ecf4;
+  --border-subtle:            rgba(0,0,0,0.08);
+  --text-muted:               rgba(0,0,0,0.45);
+  --accent:                   #1a6ef5;
+
+  /* component tokens */
+  --header-bg:    #ffffff;
+  --sidebar-bg:   #ffffff;
+  --card-bg:      #ffffff;
+  --card-bg-alt:  #f0f3fa;
+  --input-bg:     #f4f6fb;
+  --hairline:     rgba(0,0,0,0.08);
+  --nav-active-bg:#1a6ef514;
+  --nav-active-fg:#1a6ef5;
+  --nav-idle-fg:  #4a5568;
+  --bottom-nav-bg:#ffffff;
+  --toggle-track: #e2e8f0;
+  --toggle-thumb: #1a6ef5;
+}
+
+/* ── Base ── */
+@layer base {
+  html {
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+  body {
+    @apply antialiased;
+    background-color: var(--bg);
+    color: var(--fg);
+  }
+}
+
+/* ── Utility overrides that use CSS vars ── */
+.theme-header   { background-color: var(--header-bg); }
+.theme-sidebar  { background-color: var(--sidebar-bg); }
+.theme-card     { background-color: var(--card-bg); }
+.theme-card-alt { background-color: var(--card-bg-alt); }
+.theme-input    { background-color: var(--input-bg); }
+.theme-bottom-nav { background-color: var(--bottom-nav-bg); }
+
+.hairline-border {
+  border: 0.5px solid var(--hairline);
+}
+
+/* Theme toggle switch */
+.theme-toggle {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border-radius: 9999px;
+  background-color: var(--toggle-track);
+  border: 1px solid var(--hairline);
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  flex-shrink: 0;
+}
+.theme-toggle::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background-color: var(--toggle-thumb);
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+[data-theme="light"] .theme-toggle::after {
+  transform: translateX(20px);
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
