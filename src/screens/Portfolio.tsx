@@ -4,22 +4,71 @@ import { motion } from 'motion/react';
 import { Briefcase, Zap, ArrowUpRight, Plus } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import { useLang } from '@/src/context/LanguageContext';
-import { PORTFOLIO_HOLDINGS, PERF_CHART } from '@/src/data/mockData';
+import { PERF_CHART } from '@/src/data/mockData';
+import { fetchMultipleStocks } from '@/src/lib/stockApi';
+import type { StockInfo } from '@/src/types';
+import LoadingSpinner from '@/src/components/LoadingSpinner';
+
+// Danh mục mẫu (user-specific, giữ cố định avgCost/qty)
+const PORTFOLIO_CONFIG = [
+  { symbol: 'VIC', qty: 5000, avgCost: 42100 },
+  { symbol: 'HPG', qty: 12000, avgCost: 26500 },
+  { symbol: 'VCB', qty: 2000, avgCost: 90500 },
+  { symbol: 'FPT', qty: 1000, avgCost: 115000 },
+  { symbol: 'VNM', qty: 3000, avgCost: 72000 },
+  { symbol: 'MWG', qty: 2500, avgCost: 44000 },
+];
 
 type Period = '1W' | '1M' | '3M' | 'YTD';
+
+interface Holding {
+  symbol: string;
+  name: string;
+  price: number;
+  change: number;
+  qty: number;
+  avgCost: number;
+  isUp: boolean;
+}
 
 export default function Portfolio() {
   const navigate = useNavigate();
   const { t } = useLang();
   const [period, setPeriod] = React.useState<Period>('1M');
   const [showAll, setShowAll] = React.useState(false);
+  const [holdings, setHoldings] = React.useState<Holding[]>([]);
+  const [loading, setLoading] = React.useState(true);
+
+  React.useEffect(() => {
+    const symbols = PORTFOLIO_CONFIG.map(p => p.symbol);
+    fetchMultipleStocks(symbols).then(stocks => {
+      const result: Holding[] = PORTFOLIO_CONFIG.map(cfg => {
+        const s = stocks.find(x => x.symbol === cfg.symbol);
+        return {
+          symbol: cfg.symbol,
+          name: s?.name ?? cfg.symbol,
+          price: s?.price ?? 0,
+          change: s?.changePercent ?? 0,
+          qty: cfg.qty,
+          avgCost: cfg.avgCost,
+          isUp: (s?.changePercent ?? 0) >= 0,
+        };
+      });
+      setHoldings(result);
+      setLoading(false);
+    });
+  }, []);
 
   const chart = PERF_CHART[period];
-  const holdings = showAll ? PORTFOLIO_HOLDINGS : PORTFOLIO_HOLDINGS.slice(0, 3);
+  const displayHoldings = showAll ? holdings : holdings.slice(0, 3);
 
-  const totalEquity = PORTFOLIO_HOLDINGS.reduce((sum, h) => sum + h.price * h.qty, 0);
-  const totalPL = PORTFOLIO_HOLDINGS.reduce((sum, h) => sum + (h.price - h.avgCost) * h.qty, 0);
-  const plPct = ((totalPL / (totalEquity - totalPL)) * 100).toFixed(2);
+  const totalEquity = holdings.reduce((sum, h) => sum + h.price * h.qty, 0);
+  const totalPL = holdings.reduce((sum, h) => sum + (h.price - h.avgCost) * h.qty, 0);
+  const plPct = totalEquity > 0 ? ((totalPL / (totalEquity - totalPL)) * 100).toFixed(2) : '0';
+
+  if (loading) {
+    return <LoadingSpinner text="Đang tải danh mục..." />;
+  }
 
   return (
     <div className="space-y-8 animate-in slide-in-from-bottom-4 duration-500">
@@ -58,7 +107,7 @@ export default function Portfolio() {
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {holdings.map(h => (
+          {displayHoldings.map(h => (
             <HoldingCard key={h.symbol} holding={h} onClick={() => navigate(`/app/stock/${h.symbol}`)} />
           ))}
         </div>
@@ -109,10 +158,11 @@ export default function Portfolio() {
   );
 }
 
-function HoldingCard({ holding, onClick }: { holding: typeof PORTFOLIO_HOLDINGS[0]; onClick: () => void }) {
+function HoldingCard({ holding, onClick }: { holding: Holding; onClick: () => void }) {
   const { t } = useLang();
   const pl = (holding.price - holding.avgCost) * holding.qty;
   const plStr = (pl >= 0 ? '+' : '') + pl.toLocaleString('vi-VN');
+  const signal = holding.change > 1.5 ? 'Breakout' : holding.change > 0 ? 'Support Reached' : 'Resistance Alert';
   return (
     <motion.div
       whileHover={{ y: -4 }} onClick={onClick}
@@ -127,7 +177,7 @@ function HoldingCard({ holding, onClick }: { holding: typeof PORTFOLIO_HOLDINGS[
         <div className="text-right">
           <div className="font-mono font-bold text-lg">{holding.price.toLocaleString('vi-VN')}</div>
           <div className={cn('text-xs font-bold', holding.change >= 0 ? 'text-bullish' : 'text-bearish')}>
-            {holding.change >= 0 ? '+' : ''}{holding.change}%
+            {holding.change >= 0 ? '+' : ''}{holding.change.toFixed(2)}%
           </div>
         </div>
       </div>
@@ -138,7 +188,7 @@ function HoldingCard({ holding, onClick }: { holding: typeof PORTFOLIO_HOLDINGS[
       </div>
       <div className="flex gap-2">
         <div className="flex items-center gap-1.5 bg-[#d5bbff]/10 text-[#d5bbff] px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider border border-[#d5bbff]/10">
-          <Zap className="w-3 h-3 fill-current" />{holding.signal}
+          <Zap className="w-3 h-3 fill-current" />{signal}
         </div>
       </div>
     </motion.div>

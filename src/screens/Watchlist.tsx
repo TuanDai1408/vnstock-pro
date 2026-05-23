@@ -4,7 +4,9 @@ import { motion } from 'motion/react';
 import { Star, Plus, Trash2, TrendingUp, TrendingDown } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import { useLang } from '@/src/context/LanguageContext';
-import { STOCKS, SCREENER_STOCKS } from '@/src/data/mockData';
+import { fetchMultipleStocks, fetchSymbolSearch, type SymbolInfo } from '@/src/lib/stockApi';
+import type { StockInfo } from '@/src/types';
+import LoadingSpinner from '@/src/components/LoadingSpinner';
 
 export default function Watchlist() {
   const navigate = useNavigate();
@@ -12,14 +14,31 @@ export default function Watchlist() {
   const [watchlist, setWatchlist] = React.useState<string[]>(['FPT', 'VNM', 'VCB']);
   const [showAdd, setShowAdd] = React.useState(false);
   const [searchAdd, setSearchAdd] = React.useState('');
+  const [realStocks, setRealStocks] = React.useState<StockInfo[]>([]);
+  const [loading, setLoading] = React.useState(true);
+  const [suggestions, setSuggestions] = React.useState<SymbolInfo[]>([]);
+
+  React.useEffect(() => {
+    setLoading(true);
+    fetchMultipleStocks(watchlist).then(data => {
+      setRealStocks(data);
+      setLoading(false);
+    });
+  }, [watchlist]);
+
+  // Search suggestions from API
+  React.useEffect(() => {
+    if (!showAdd) return;
+    const timer = setTimeout(() => {
+      fetchSymbolSearch(searchAdd || 'A').then(results => {
+        setSuggestions(results.filter(s => !watchlist.includes(s.symbol)).slice(0, 6));
+      });
+    }, 300);
+    return () => clearTimeout(timer);
+  }, [searchAdd, showAdd, watchlist]);
 
   const remove = (sym: string) => setWatchlist(prev => prev.filter(s => s !== sym));
   const add = (sym: string) => { if (!watchlist.includes(sym)) setWatchlist(prev => [...prev, sym]); setShowAdd(false); setSearchAdd(''); };
-
-  const suggestions = SCREENER_STOCKS.filter(s =>
-    !watchlist.includes(s.symbol) &&
-    (s.symbol.toLowerCase().includes(searchAdd.toLowerCase()) || s.name.toLowerCase().includes(searchAdd.toLowerCase()))
-  ).slice(0, 6);
 
   return (
     <div className="space-y-6 animate-in fade-in duration-500">
@@ -60,7 +79,7 @@ export default function Watchlist() {
                   <span className="font-bold text-sm" style={{ color: 'var(--nav-active-fg)' }}>{s.symbol}</span>
                   <span className="text-xs ml-2" style={{ color: 'var(--text-muted)' }}>{s.name}</span>
                 </div>
-                <span className={cn('text-xs font-bold', s.isUp ? 'text-bullish' : 'text-bearish')}>{s.change}</span>
+                <span className="text-[10px]" style={{ color: 'var(--text-muted)' }}>{s.exchange}</span>
               </button>
             ))}
           </div>
@@ -74,14 +93,16 @@ export default function Watchlist() {
             {lang === 'vi' ? 'Danh sách trống. Thêm cổ phiếu để theo dõi.' : 'Empty. Add stocks to track them.'}
           </p>
         </div>
+      ) : loading ? (
+        <LoadingSpinner text={lang === 'vi' ? 'Đang tải dữ liệu giá...' : 'Loading price data...'} />
       ) : (
         <div className="hairline-border rounded-xl overflow-hidden" style={{ backgroundColor: 'var(--card-bg)' }}>
           {watchlist.map((sym, i) => {
-            const s = STOCKS[sym] ?? SCREENER_STOCKS.find(x => x.symbol === sym);
+            const s = realStocks.find(x => x.symbol === sym);
             if (!s) return null;
-            const isUp = (s as any).change >= 0 || (s as any).changePercent >= 0;
-            const price = (s as any).price;
-            const change = (s as any).changePercent ?? parseFloat((s as any).change);
+            const isUp = s.changePercent >= 0;
+            const price = s.price;
+            const change = s.changePercent;
             return (
               <motion.div
                 key={sym} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: i * 0.05 }}

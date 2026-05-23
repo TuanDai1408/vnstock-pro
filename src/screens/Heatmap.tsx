@@ -3,7 +3,9 @@ import { useNavigate } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { cn } from '@/src/lib/utils';
 import { useLang } from '@/src/context/LanguageContext';
-import { SCREENER_STOCKS } from '@/src/data/mockData';
+import { fetchScreenerStocks } from '@/src/lib/stockApi';
+import type { ScreenerStock } from '@/src/data/mockData';
+import LoadingSpinner from '@/src/components/LoadingSpinner';
 
 type HeatView = 'sector' | 'top50';
 
@@ -20,6 +22,16 @@ export default function Heatmap() {
   const navigate = useNavigate();
   const { lang, t } = useLang();
   const [view, setView] = React.useState<HeatView>('sector');
+  const [SCREENER_STOCKS, setStocks] = React.useState<ScreenerStock[]>([]);
+  const [loading, setLoading] = React.useState(true);
+
+  React.useEffect(() => {
+    // Load 20 mã chính cho heatmap (đủ nhanh, đủ đa dạng ngành)
+    fetchScreenerStocks().then(data => {
+      setStocks(data);
+      setLoading(false);
+    }).catch(() => setLoading(false));
+  }, []);
 
   // Group by sector for sector view
   const sectors = React.useMemo(() => {
@@ -29,13 +41,31 @@ export default function Heatmap() {
       map[s.sector].push(s);
     });
     return Object.entries(map).sort((a, b) => b[1].length - a[1].length);
-  }, []);
+  }, [SCREENER_STOCKS]);
 
   const top50 = React.useMemo(() =>
     [...SCREENER_STOCKS].sort((a, b) => parseFloat(b.vol) - parseFloat(a.vol)).slice(0, 20),
-  []);
+  [SCREENER_STOCKS]);
 
   const displayList = view === 'top50' ? top50 : SCREENER_STOCKS;
+
+  if (loading) {
+    return <LoadingSpinner text={lang === 'vi' ? 'Đang tải bản đồ nhiệt...' : 'Loading heatmap...'} />;
+  }
+
+  if (SCREENER_STOCKS.length === 0) {
+    return (
+      <div className="flex flex-col items-center justify-center min-h-[50vh] gap-4">
+        <p className="text-sm" style={{ color: 'var(--text-muted)' }}>
+          {lang === 'vi' ? 'Không thể tải dữ liệu. Vui lòng thử lại.' : 'Failed to load data. Please try again.'}
+        </p>
+        <button onClick={() => { setLoading(true); fetchScreenerStocks().then(d => { setStocks(d); setLoading(false); }); }}
+          className="px-4 py-2 rounded-lg text-sm font-bold" style={{ backgroundColor: 'var(--nav-active-fg)', color: 'var(--bg)' }}>
+          {lang === 'vi' ? 'Tải lại' : 'Retry'}
+        </button>
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-6 animate-in zoom-in-95 duration-500">

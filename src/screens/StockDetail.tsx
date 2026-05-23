@@ -4,7 +4,9 @@ import { motion } from 'motion/react';
 import { ArrowLeft, Star, Share2, TrendingUp, TrendingDown, Activity, Zap } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import { useLang } from '@/src/context/LanguageContext';
-import { STOCKS, CANDLE_DATA, type Candle as CandleData } from '@/src/data/mockData';
+import { type Candle as CandleData } from '@/src/data/mockData';
+import { fetchStockDetail, fetchCandleData as fetchCandlesAPI, type StockDetailInfo } from '@/src/lib/stockApi';
+import LoadingSpinner from '@/src/components/LoadingSpinner';
 
 type Period = '1H' | '1D' | '1W' | '1M' | '1Y';
 
@@ -96,14 +98,32 @@ export default function StockDetail() {
   const [period, setPeriod] = React.useState<Period>('1D');
   const [inWatchlist, setInWatchlist] = React.useState(false);
 
-  const stock = STOCKS[symbol] ?? STOCKS['FPT'];
+  // Real-time data
+  const [realStock, setRealStock] = React.useState<StockDetailInfo | null>(null);
+  const [candles, setCandles] = React.useState<CandleData[]>([]);
+  const [loading, setLoading] = React.useState(true);
+
+  React.useEffect(() => {
+    setLoading(true);
+    fetchStockDetail(symbol).then(data => {
+      setRealStock(data);
+      setLoading(false);
+    });
+  }, [symbol]);
+
+  React.useEffect(() => {
+    const periodKey = PERIOD_MAP[period] as any;
+    fetchCandlesAPI(symbol, periodKey).then(data => { setCandles(data); });
+  }, [symbol, period]);
+
+  if (loading || !realStock) {
+    return <LoadingSpinner text={`Đang tải ${symbol}...`} />;
+  }
+
+  const stock = realStock;
   const isUp = stock.change >= 0;
   const priceStr = stock.price.toLocaleString('vi-VN');
   const changeStr = `${isUp ? '+' : ''}${stock.change.toLocaleString('vi-VN')} (${isUp ? '+' : ''}${stock.changePercent}%)`;
-
-  // Lấy candle data theo period
-  const candleKey = PERIOD_MAP[period];
-  const candles = CANDLE_DATA[symbol]?.[candleKey] ?? CANDLE_DATA['FPT']?.['3T'] ?? [];
 
   return (
     <div className="space-y-6 md:space-y-8 animate-in slide-in-from-right-4 duration-500">

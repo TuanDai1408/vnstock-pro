@@ -40,7 +40,7 @@ export default function Landing() {
           </div>
 
           <button
-            onClick={() => navigate('/app/market')}
+            onClick={() => navigate('/login')}
             className="bg-[#388bfd] text-white px-6 py-2 rounded-xl font-bold text-sm hover:brightness-110 active:scale-95 transition-all shadow-lg shadow-[#388bfd]/20"
           >
             {t('landing', 'getStarted')}
@@ -72,13 +72,14 @@ export default function Landing() {
           className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <button
-            onClick={() => navigate('/app/market')}
+            onClick={() => navigate('/login')}
             className="w-full sm:w-auto bg-[#388bfd] text-white px-10 py-5 rounded-2xl font-bold flex items-center justify-center gap-3 text-lg hover:brightness-110 active:scale-[0.98] transition-all shadow-2xl shadow-[#388bfd]/30"
           >
             {t('landing', 'ctaPrimary')}
             <ArrowRight size={20} />
           </button>
           <button
+            onClick={() => navigate('/login')}
             className="w-full sm:w-auto border px-10 py-5 rounded-2xl font-bold text-lg transition-all hover:opacity-80"
             style={{ borderColor: 'var(--hairline)' }}
           >
@@ -105,6 +106,7 @@ export default function Landing() {
               perMonth={t('landing', 'perMonth')}
               features={[t('landing', 'freeFeat1'), t('landing', 'freeFeat2'), t('landing', 'freeFeat3')]}
               ctaLabel={t('landing', 'startFree')}
+              onCtaClick={() => navigate('/login')}
             />
             <PricingCard
               name="Pro"
@@ -114,6 +116,7 @@ export default function Landing() {
               mostPopularLabel={t('landing', 'mostPopular')}
               features={[t('landing', 'proFeat1'), t('landing', 'proFeat2'), t('landing', 'proFeat3'), t('landing', 'proFeat4')]}
               ctaLabel={t('landing', 'upgradePro')}
+              onCtaClick={() => navigate('/login')}
             />
           </div>
         </div>
@@ -138,9 +141,9 @@ function FeatureCard({ icon, title, desc }: { icon: React.ReactNode; title: stri
   );
 }
 
-function PricingCard({ name, price, perMonth, popular, mostPopularLabel, features, ctaLabel }: {
+function PricingCard({ name, price, perMonth, popular, mostPopularLabel, features, ctaLabel, onCtaClick }: {
   name: string; price: string; perMonth: string; popular?: boolean;
-  mostPopularLabel?: string; features: string[]; ctaLabel: string;
+  mostPopularLabel?: string; features: string[]; ctaLabel: string; onCtaClick?: () => void;
 }) {
   return (
     <div className={cn(
@@ -164,10 +167,12 @@ function PricingCard({ name, price, perMonth, popular, mostPopularLabel, feature
           </li>
         ))}
       </ul>
-      <button className={cn(
-        'w-full py-4 rounded-2xl font-bold text-sm transition-all active:scale-[0.98]',
-        popular ? 'bg-white text-[#388bfd] hover:brightness-110' : 'hover:opacity-80'
-      )} style={!popular ? { backgroundColor: 'var(--surface-dim)' } : {}}>
+      <button
+        onClick={onCtaClick}
+        className={cn(
+          'w-full py-4 rounded-2xl font-bold text-sm transition-all active:scale-[0.98] cursor-pointer',
+          popular ? 'bg-white text-[#388bfd] hover:brightness-110' : 'hover:opacity-80'
+        )} style={!popular ? { backgroundColor: 'var(--surface-dim)' } : {}}>
         {ctaLabel}
       </button>
     </div>

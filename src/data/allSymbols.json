@@ -1,0 +1,5438 @@
+{
+  "total": 905,
+  "hose": 248,
+  "hnx": 203,
+  "upcom": 435,
+  "stocks": [
+    {
+      "symbol": "0500",
+      "name": "Dầu khí",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "1300",
+      "name": "Hóa chất",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "1700",
+      "name": "Tài nguyên",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "2300",
+      "name": "Xây dựng và Vật liệu",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "2700",
+      "name": "Hàng hóa và dịch vụ công nghiệp",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "3300",
+      "name": "Ôtô và linh kiện phụ tùng",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "3500",
+      "name": "Thực phẩm và Đồ uống",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "3700",
+      "name": "Đồ dùng cá nhân và đồ gia dụng",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "41B5G6000",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm tháng 06/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41B5G9000",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm tháng 09/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41B5GC000",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm tháng 12/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41BAG3000",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm tháng 3/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41BAG6000",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm tháng 6/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41BAG9000",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm tháng 9/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41BAGC000",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm tháng 12/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I1F7000",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 07/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I1F8000",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 08/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I1FA000",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 10/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I1G2000",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 2/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I1G3000",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 03/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I1G4000",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 4/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I1G5000",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 5/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I1G6000",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 6/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I1G7000",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 7/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I1G9000",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 9/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I1GC000",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 12/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I2FA000",
+      "name": "Hợp đồng tương lai chỉ số VN100 tháng 10/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I2FC000",
+      "name": "Hợp đồng tương lai chỉ số VN100 tháng 12/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I2G2000",
+      "name": "Hợp đồng tương lai chỉ số VN100 tháng 2/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I2G3000",
+      "name": "Hợp đồng tương lai chỉ số VN100 tháng 3/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I2G4000",
+      "name": "Hợp đồng tương lai chỉ số VN100 tháng 4/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I2G5000",
+      "name": "Hợp đồng tương lai chỉ số VN100 tháng 5/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I2G6000",
+      "name": "Hợp đồng tương lai chỉ số VN100 tháng 6/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I2G7000",
+      "name": "Hợp đồng tương lai chỉ số VN100 tháng 7/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I2G9000",
+      "name": "Hợp đồng tương lai chỉ số VN100 tháng 9/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "41I2GC000",
+      "name": "Hợp đồng tương lai chỉ số VN100 tháng 12/2026",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "4500",
+      "name": "Y tế",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "5300",
+      "name": "Dịch vụ bán lẻ",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "5500",
+      "name": "Phương tiện truyền thông",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "5700",
+      "name": "Du lịch và Giải trí",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "6500",
+      "name": "Viễn thông",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "7500",
+      "name": "Dịch vụ tiện ích",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "8300",
+      "name": "Ngân hàng",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "8500",
+      "name": "Bảo hiểm",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "8600",
+      "name": "Bất động sản",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "8700",
+      "name": "Dịch vụ tài chính",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "9500",
+      "name": "Công nghệ",
+      "exchange": "VNDIRECT",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "A32",
+      "name": "CTCP 32",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AAA",
+      "name": "Nhựa An Phát Xanh",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AAH",
+      "name": "Hợp Nhất",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AAM",
+      "name": "Thủy sản Mekong",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AAN",
+      "name": "AAN",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AAS",
+      "name": "Chứng khoán SmartInvest",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AAT",
+      "name": "Tiên Sơn Thanh Hóa",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ABB",
+      "name": "Ngân hàng An Bình",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ABC",
+      "name": "Truyền thông VMG",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ABI",
+      "name": "Bảo hiểm Agribank",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ABR",
+      "name": "ĐT Nhãn Hiệu Việt",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ABS",
+      "name": "Nông nghiệp Bình Thuận",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ABT",
+      "name": "Thủy sản Bến Tre",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ACB",
+      "name": "Ngân hàng Á Châu",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ACC",
+      "name": "Bình Dương ACC",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ACE",
+      "name": "Bê tông An Giang",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ACG",
+      "name": "Công ty gỗ An Cường",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ACL",
+      "name": "XNK Thủy sản Cửu Long An Giang",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ACS",
+      "name": "X.lắp T.mại 2",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ACV",
+      "name": "Cảng Hàng không VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ADP",
+      "name": "CTCP Sơn Á Đông",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ADS",
+      "name": "CTCP Damsan",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AFX",
+      "name": "XNK N.sản An Giang",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AG1",
+      "name": "CTCP 28.1",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AGG",
+      "name": "Bất động sản An Gia",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AGM",
+      "name": "CTCP XNK An Giang",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AGR",
+      "name": "Chứng khoán Agribank",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AIC",
+      "name": "Bảo hiểm Hàng không",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AIG",
+      "name": "NGUYÊN LIỆU Á CHÂU AIG",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ALC",
+      "name": "ALC",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ALT",
+      "name": "Văn hoá Tân Bình",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AME",
+      "name": "Alphanam E&C",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AMP",
+      "name": "CTCP Armephaco",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AMV",
+      "name": "T.bị y tế Việt Mỹ",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ANT",
+      "name": "R.quả Th.phẩm An Giang",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "APC",
+      "name": "Chiếu xạ An Phú",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "APF",
+      "name": "N.sản Quảng Ngãi",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "API",
+      "name": "ĐT Châu Á - TBD",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "APL",
+      "name": "Cơ khí T.bị áp lực",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "APS",
+      "name": "Chứng khoán APEC",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "APT",
+      "name": "Hải sản Sài Gòn",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ARM",
+      "name": "XNK Hàng không",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ART",
+      "name": "Chứng khoán BOS",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ASG",
+      "name": "Tập đoàn ASG",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ASP",
+      "name": "Dầu khí An Pha",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AST",
+      "name": "DV Hg không Taseco",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ATA",
+      "name": "CTCP NTACO",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ATG",
+      "name": "An Trường An",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ATS",
+      "name": "Đầu tư ATS",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "AVG",
+      "name": "Phân bón QT Âu Việt",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BAL",
+      "name": "Bao bì nc giải khát",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BBH",
+      "name": "Bao bì Hoàng Thạch",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BBM",
+      "name": "Bia HN Nam Định",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BCA",
+      "name": "CTCP B.C.H",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BCE",
+      "name": "XD & GT Bình Dg",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BCG",
+      "name": "Bamboo Capital",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BCM",
+      "name": "TCT ĐTPT C.Nghiệp",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BCP",
+      "name": "Dược Becamex",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BCR",
+      "name": "CTCP BCG Land",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BCV",
+      "name": "CTCP Bằng Giang",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BDG",
+      "name": "MAY MẶC BÌNH DƯƠNG",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BED",
+      "name": "Sách T.bị Đà Nẵng",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BEL",
+      "name": "Điện tử Biên Hòa",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BFC",
+      "name": "Phân bón Bình Điền",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BHA",
+      "name": "Th.điện Bắc Hà",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BHC",
+      "name": "Bê tông Biên Hòa",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BHH",
+      "name": "Bia Hà Nội - Hưng Yên 89",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BHI",
+      "name": "Bảo hiểm Sài Gòn - Hà Nội",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BHN",
+      "name": "TCT Bia Hà Nội",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BHP",
+      "name": "Bia HN Hải Phòng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BID",
+      "name": "Ngân hàng BIDV",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BKC",
+      "name": "K.sản Bắc Kạn",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BLF",
+      "name": "Thủy sản Bạc Liêu",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BLT",
+      "name": "L.thực Bình Định",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BMC",
+      "name": "K.sản Bình Định",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BMD",
+      "name": "Đ.thị Bình Thuận",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BMF",
+      "name": "Chất đốt Đồng Nai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BMJ",
+      "name": "Khoáng sản Miền Đông AHP",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BMK",
+      "name": "CTCP Kỹ thuật Mèo Đen",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BMP",
+      "name": "Nhựa Bình Minh",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BMV",
+      "name": "Vinafood 1",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BNA",
+      "name": "Tập đoàn Đầu tư Bảo Ngọc",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BNW",
+      "name": "Nước sạch Bắc Ninh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BOT",
+      "name": "BOT Cầu Thái Hà",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BQB",
+      "name": "Bia HN Quảng Bình",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BRC",
+      "name": "Cao su Bến Thành",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BRS",
+      "name": "DV Đô thị Bà Rịa",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BSA",
+      "name": "Th.điện Buôn Đôn",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BSD",
+      "name": "Bia SG Đồng Xuân",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BSI",
+      "name": "Chứng khoán BIDV",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BSP",
+      "name": "Bia SG Phú Thọ",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BT1",
+      "name": "B.vệ thực vật 1 TW",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BT6",
+      "name": "CTCP Beton 6",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BTG",
+      "name": "Bao bì Tiền Giang",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BVG",
+      "name": "Thép Bắc Việt",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BVH",
+      "name": "Tập đoàn Bảo Việt",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BVL",
+      "name": "BV Land",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BVN",
+      "name": "CTCP Bông Việt Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BWA",
+      "name": "C.thoát nc Bảo Lộc",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "BWE",
+      "name": "M.trường Bình Dg",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "C21",
+      "name": "CTCP Thế kỷ 21",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "C22",
+      "name": "CTCP 22",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "C32",
+      "name": "CTCP CIC30",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "C4G",
+      "name": "CTCP Tập đoàn CIENCO4",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CACB2503",
+      "name": "Chứng quyền mua ACB kỳ hạn 10 tháng của SSI",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CACB2505",
+      "name": "Chứng quyền mua ACB kỳ hạn 9 tháng của BSC",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CACB2510",
+      "name": "Chứng quyền mua ACB kỳ hạn 12 tháng của SSI",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CACB2511",
+      "name": "Chứng quyền mua ACB kỳ hạn 15 tháng của SSI",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CACB2516",
+      "name": "Chứng quyền mua ACB kỳ hạn 12 tháng của KAFI",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CACB2602",
+      "name": "Chứng quyền mua ACB kỳ hạn 9 tháng của TCX",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CAG",
+      "name": "Cảng An Giang",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CAR",
+      "name": "Giáo dục Trí Việt",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CBI",
+      "name": "Gang thép Cao Bằng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CC1",
+      "name": "TCT Xây dựng số 1",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CCL",
+      "name": "Đô thị DK Cửu Lg",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CCP",
+      "name": "Cảng Cửa Cấm HP",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CCV",
+      "name": "XD C.nghiệp & Đ.thị VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CDG",
+      "name": "CTCP Cầu Đuống",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CDR",
+      "name": "XD Cao su Đồng Nai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CEN",
+      "name": "DV Hg Không Cencon",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CEO",
+      "name": "Tập đoàn C.E.O",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CFPT2505",
+      "name": "Chứng quyền mua FPT kỳ hạn 12 tháng của BSC",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2509",
+      "name": "Chứng quyền mua FPT kỳ hạn 8 tháng của KISVN",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2511",
+      "name": "Chứng quyền mua FPT kỳ hạn 9 tháng của HCM",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2514",
+      "name": "Chứng quyền mua FPT kỳ hạn 5 tháng của SSI",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2516",
+      "name": "Chứng quyền mua FPT kỳ hạn 7 tháng của VPBS",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2519",
+      "name": "Chứng quyền mua FPT kỳ hạn 7 tháng của ACBS",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2520",
+      "name": "Chứng quyền mua FPT kỳ hạn 12 tháng của PHS",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2521",
+      "name": "Chứng quyền mua FPT kỳ hạn 11 tháng của PHS",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2524",
+      "name": "Chứng quyền mua FPT kỳ hạn 10 tháng của KISVN",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2525",
+      "name": "Chứng quyền mua FPT kỳ hạn 6 tháng của MSVN",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2527",
+      "name": "Chứng quyền mua FPT kỳ hạn 5 tháng của VND",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2529",
+      "name": "Chứng quyền mua FPT kỳ hạn 17 tháng của VND",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2533",
+      "name": "Chứng quyền mua FPT kỳ hạn 15 tháng của KAFI",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2534",
+      "name": "Chứng quyền mua FPT kỳ hạn 6 tháng của VCI",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2604",
+      "name": "Chứng quyền mua FPT kỳ hạn 12 tháng của LPBS",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFPT2605",
+      "name": "Chứng quyền mua FPT kỳ hạn 6 tháng của VPBS",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CFV",
+      "name": "Cà phê Thắng Lợi",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CGV",
+      "name": "Vinaceglass",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CHDB2504",
+      "name": "Chứng quyền mua HDB kỳ hạn 8 tháng của KISVN",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CHDB2601",
+      "name": "Chứng quyền mua HDB kỳ hạn 6 tháng của VPBS",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CHDB2602",
+      "name": "Chứng quyền mua HDB kỳ hạn 9 tháng của VPBS",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CHP",
+      "name": "Th.điện M.Trung",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "CHPG2406",
+      "name": "Chứng quyền mua HPG kỳ hạn 12 tháng của SSI",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CHPG2504",
+      "name": "Chứng quyền mua HPG kỳ hạn 10 tháng của SSI",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CHPG2506",
+      "name": "Chứng quyền mua HPG kỳ hạn 12 tháng của BSC",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CHPG2510",
+      "name": "Chứng quyền mua HPG kỳ hạn 12 tháng của TCBS",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CHPG2513",
+      "name": "Chứng quyền mua HPG kỳ hạn 7 tháng của KISVN",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CHPG2515",
+      "name": "Chứng quyền mua HPG kỳ hạn 9 tháng của KISVN",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "CHPG2517",
+      "name": "Chứng quyền mua HPG kỳ hạn 12 tháng của HCM",
+      "exchange": "HOSE",
+      "type": "CHỨNG QUYỀN"
+    },
+    {
+      "symbol": "D11",
+      "name": "CTCP Địa ốc 11",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "D2D",
+      "name": "Đô thị C.nghiệp 2",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DAC",
+      "name": "382 Đông Anh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DAE",
+      "name": "Sách Giaó dục ĐN",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DAG",
+      "name": "TĐ Nhựa Đông Á",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DAH",
+      "name": "Khách Sạn Đông Á",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DAN",
+      "name": "CTCP Dược Danapha",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DC4",
+      "name": "DICERA",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DCF",
+      "name": "XD & Thiết kế Số 1",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DCG",
+      "name": "May Đáp Cầu",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DCH",
+      "name": "HCSC",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DCM",
+      "name": "Đạm Cà Mau",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DCR",
+      "name": "Gạch Men Cosevco",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DCT",
+      "name": "Lợp VLXD Đồng Nai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DCV",
+      "name": "DCV",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DDG",
+      "name": "XNK Đông Dương",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DDN",
+      "name": "T.bị y tế Đà Nẵng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DDV",
+      "name": "DAP - VINACHEM",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DFC",
+      "name": "Xích Líp Đông Anh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DGC",
+      "name": "Hóa chất Đức Giang",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DGW",
+      "name": "CTCP Thế giới Số",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DHB",
+      "name": "Đạm Hà Bắc",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DHC",
+      "name": "Đông Hải Bến Tre",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DHG",
+      "name": "Dược Hậu Giang",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DHM",
+      "name": "P.triển Dương Hiếu",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DIC",
+      "name": "Đầu tư T.mại DIC",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DID",
+      "name": "DIC - Đồng Tiến",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DIH",
+      "name": "Xây dựng Hội An",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DKC",
+      "name": "Chợ Lạng Sơn",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DKG",
+      "name": "Tập đoàn DamiK",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DL1",
+      "name": "CTCP Alpha Seven",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DLG",
+      "name": "Đức Long Gia Lai",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DLR",
+      "name": "CTCP Địa ốc Đà Lạt",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DMC",
+      "name": "XNK Y tế Domesco",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DNC",
+      "name": "Điện nước lắp máy Hải Phòng",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DND",
+      "name": "V.liệu Đồng Nai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DNT",
+      "name": "Du lịch Đồng Nai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DOC",
+      "name": "V.tư N.nghiệp Đ.Nai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DOP",
+      "name": "V.tải X.dầu Đ.Tháp",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DP1",
+      "name": "Dược phẩm TW CPC1",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DPC",
+      "name": "CTCP nhựa Đà Nẵng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DRC",
+      "name": "Cao Su Đà Nẵng",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DSE",
+      "name": "DNSE JSC",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DSP",
+      "name": "Du lịch Phú Thọ",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DVG",
+      "name": "Sơn Đại Việt",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DVN",
+      "name": "Dược Việt Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DVW",
+      "name": "DV cấp nc Đồng Nai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DWS",
+      "name": "C.nước và MTĐT Đ.Tháp",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DXP",
+      "name": "Cảng Đoạn Xá",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "DZM",
+      "name": "Chế tạo máy Dzĩ An",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "E12",
+      "name": "XÂY DỰNG ĐIỆN VNECO12",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "E1VFVN30",
+      "name": "Quỹ ETF DCVFMVN30",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "E29",
+      "name": "X.dựng & Kỹ thuật 29",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EBS",
+      "name": "Sách Giáo Dục HN",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ECI",
+      "name": "Tranh ảnh Giáo dục",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ECO",
+      "name": "Nhựa sinh thái VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EFI",
+      "name": "Tài chính Giáo dục",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EGL",
+      "name": "EGL",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EIB",
+      "name": "Eximbank",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EIC",
+      "name": "CTCP EVN Quốc tế",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EID",
+      "name": "ĐTPT giáo dục HN",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EIN",
+      "name": "Dịch vụ Điện lực",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ELC",
+      "name": "C.nghệ Đ.tử V.thông",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EME",
+      "name": "CTCP Điện Cơ",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EMG",
+      "name": "Phụ tùng Cơ điện",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EMS",
+      "name": "Chuyển phát Bưu điện",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EVE",
+      "name": "CTCP Everpia",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EVF",
+      "name": "Tài chính Điện lực",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EVG",
+      "name": "Tập đoàn Everland",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "EVS",
+      "name": "Chứng khoán EVS",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "F88",
+      "name": "Đầu tư F88",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FBC",
+      "name": "Cơ khí Phổ Yên",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FCC",
+      "name": "Liên Hợp Thực Phẩm",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FCM",
+      "name": "Bê tông Phan Vũ",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FCN",
+      "name": "CTCP FECON",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FCS",
+      "name": "Lương thực TP.HCM",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FDC",
+      "name": "P.triển Đ.tư HCM",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FGL",
+      "name": "Cà phê Gia Lai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FHN",
+      "name": "XNK Th.phẩm HN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FHS",
+      "name": "FAHASA",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FIC",
+      "name": "TCT VLXD số 1",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FID",
+      "name": "ĐTPT D.nghiệp VN",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FIR",
+      "name": "Địa ốc First Real",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FIT",
+      "name": "Tập đoàn F.I.T",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FMC",
+      "name": "Thực phẩm Sao Ta",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FOC",
+      "name": "Dịch vụ trực tuyến FPT",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FOX",
+      "name": "Viễn thông FPT",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FPT",
+      "name": "CTCP FPT",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FRC",
+      "name": "Lâm đặc sản Q.Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FRM",
+      "name": "Lâm nghiệp Sài Gòn",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FRT",
+      "name": "Bán lẻ KTS FPT",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FSO",
+      "name": "Đóng tàu th.sản VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FT1",
+      "name": "Phụ tùng máy số 1",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FTI",
+      "name": "T.mại Hữu Nghị",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FTM",
+      "name": "ĐTPT Đức Quân",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FTS",
+      "name": "Chứng khoán FPT",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "FUCTVGF3",
+      "name": "Quỹ Thiên Việt 3",
+      "exchange": "HOSE",
+      "type": "CHỨNG CHỈ QUỸ"
+    },
+    {
+      "symbol": "FUCTVGF4",
+      "name": "Quỹ Thiên Việt 4",
+      "exchange": "HOSE",
+      "type": "CHỨNG CHỈ QUỸ"
+    },
+    {
+      "symbol": "FUCTVGF5",
+      "name": "Quỹ Thiên Việt 5",
+      "exchange": "HOSE",
+      "type": "CHỨNG CHỈ QUỸ"
+    },
+    {
+      "symbol": "FUCVREIT",
+      "name": "Quỹ BĐS Techcom VN",
+      "exchange": "HOSE",
+      "type": "CHỨNG CHỈ QUỸ"
+    },
+    {
+      "symbol": "FUEABVND",
+      "name": "ETF ABFVN DIAMOND",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUEBFVND",
+      "name": "BVFVN DIAMOND ETF",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUEDCMID",
+      "name": "Quỹ ETF DCVFMVNMIDCAP",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUEFCV50",
+      "name": "FCAP VNX50",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUEIP100",
+      "name": "IPAAM VN100",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUEKIV30",
+      "name": "Quỹ KIM",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUEKIVFS",
+      "name": "Quỹ ETF KIM GROWTH VNFINSELECT ETF",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUEKIVND",
+      "name": "ETF KIM GROWTH VN DIAMOND",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUEMAV30",
+      "name": "ETF MAFM VN30",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUEMAVND",
+      "name": "ETF MAFM VNDIAMOND",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUESSV30",
+      "name": "SSIAM VN30",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUESSV50",
+      "name": "ETF SSIAM VNX50",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUESSVFL",
+      "name": "SSIAM VNFIN LEAD",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUETCC50",
+      "name": "Quỹ ETF TECHCOM CAPITAL VNX50",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUETPVND",
+      "name": "ETF VFCVN DIAMOND",
+      "exchange": "HOSE",
+      "type": "CHỨNG CHỈ QUỸ"
+    },
+    {
+      "symbol": "FUEVFVND",
+      "name": "Quỹ ETF DCVFMVN DIAMOND",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "FUEVN100",
+      "name": "Quỹ ETF VinaCapital VN100",
+      "exchange": "HOSE",
+      "type": "QUỸ HOÁN ĐỔI DM"
+    },
+    {
+      "symbol": "G20",
+      "name": "May Vĩnh Phúc",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "G36",
+      "name": "Tổng công ty 36",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GAS",
+      "name": "TCT Khí Việt Nam",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GB05F1Q",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm đáo hạn cuối quý gần nhất",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB05F2312",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm tháng 12/2023",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB05F2403",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm  tháng 03/2024",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB05F2406",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm tháng 06/2024",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB05F2409",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm tháng 09/2024",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB05F2412",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm  tháng 12/2024",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB05F2509",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm  tháng 09/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB05F2512",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm tháng 12/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB05F2Q",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm đáo hạn cuối quý tiếp theo",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB05F3Q",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 05 năm đáo hạn cuối quý thứ 3 gần nhất",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB10F1Q",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm đáo hạn cuối quý gần nhất",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB10F2312",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm tháng 12/2023",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB10F2406",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm  tháng 06/2024",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB10F2409",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm  tháng 09/2024",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB10F2503",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm  tháng 03/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB10F2506",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm  tháng 06/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB10F2509",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm  tháng 09/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB10F2512",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm tháng 12/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB10F2Q",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm đáo hạn cuối quý tiếp theo",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GB10F3Q",
+      "name": "Hợp đồng tương lai TPCP kỳ hạn 10 năm đáo hạn cuối quý thứ 3 gần nhất",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "GCB",
+      "name": "Petec Bình Định",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GCF",
+      "name": "GC Food",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GDA",
+      "name": "Tôn Đông Á",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GDH",
+      "name": "GDH",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GDT",
+      "name": "Gỗ Đức Thành",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GDW",
+      "name": "Cấp nc Gia Định",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GEE",
+      "name": "Gelex Electric",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GEL",
+      "name": "GELEX INFRASTRUCTURE JSC",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GER",
+      "name": "Thể thao Geru",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GEX",
+      "name": "Tập đoàn Gelex",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GGG",
+      "name": "Ô tô Giải Phóng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GH3",
+      "name": "Công ty Giao thông Hà Nội",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GHC",
+      "name": "Th.điện Gia Lai",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GIC",
+      "name": "VSC GREEN LOGISTICS",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GIL",
+      "name": "XNK Bình Thạnh",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GKM",
+      "name": "GKM Holdings",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GLC",
+      "name": "Vàng Lào Cai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GLW",
+      "name": "C.thoát nc Gia Lai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GMA",
+      "name": "G-AUTOMOBILE Việt Nam",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GMC",
+      "name": "Garmex Sài Gòn",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GMD",
+      "name": "CTCP Gemadept",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GMH",
+      "name": "CTCP Minh Hưng Quảng Trị",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GMX",
+      "name": "Gạch XD Mỹ Xuân",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GND",
+      "name": "Gạch ngói Đồng Nai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GTD",
+      "name": "Giầy Thượng Đình",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GTS",
+      "name": "C.trình GT SG",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "GVR",
+      "name": "Cao su Việt Nam",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HAG",
+      "name": "Hoàng Anh Gia Lai",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HAM",
+      "name": "Vật tư Hậu Giang",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HAR",
+      "name": "BĐS An Dương Thảo Điền",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HAT",
+      "name": "Thương mại Bia HN",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HBD",
+      "name": "Bao bì Bình Dương",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HC3",
+      "name": "XD số 3 Hải Phòng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HCC",
+      "name": "Bê tông Hòa Cẩm",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HCT",
+      "name": "Thương mai - Dịch vụ - Vận tải xi măng Hải Phòng",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HD2",
+      "name": "ĐTPT nhà HUD2",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HD8",
+      "name": "ĐTPT nhà và đ.thị HUD8",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HDC",
+      "name": "Nhà Bà Rịa VT",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HEJ",
+      "name": "XD Thủy Lợi VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HES",
+      "name": "DV Giải trí Hà Nội",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HFC",
+      "name": "X.dầu HFC",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HFX",
+      "name": "SX - XNK Thanh Hà",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HGM",
+      "name": "K.sản Hà Giang",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HGT",
+      "name": "Du lịch Hương Giang",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HHB",
+      "name": "HHB",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HHV",
+      "name": "Hạ tầng giao thông Đèo Cả",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HII",
+      "name": "An Tiến Industries",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HIO",
+      "name": "Helio Energy",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HJC",
+      "name": "CTCP Hòa Việt",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HJS",
+      "name": "Thủy điện Nậm Mu",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HKB",
+      "name": "Th.phẩm Kinh Bắc",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HKT",
+      "name": "Đầu tư QP Xanh",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HLB",
+      "name": "Bia Hạ Long",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HLC",
+      "name": "Than Hà Lầm",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HLD",
+      "name": "BĐS HUDLAND",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HLO",
+      "name": "Công nghệ Ha Lô",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HLY",
+      "name": "gốm xây dựng Yên Hưng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HMD",
+      "name": "Hóa chất Minh Đức",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HMH",
+      "name": "CTCP Hải Minh",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HNB",
+      "name": "CTCP Bến xe Hà Nội",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HNG",
+      "name": "Nông nghiệp HAGL",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HNXCON",
+      "name": "HNXCON",
+      "exchange": "HNX",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "HNXLCAP",
+      "name": "HNXLCAP",
+      "exchange": "HNX",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "HNXMAN",
+      "name": "HNXMAN",
+      "exchange": "HNX",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "HNXMSCAP",
+      "name": "HNXMSCAP",
+      "exchange": "HNX",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "HPB",
+      "name": "CTCP Bao bì PP",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HPD",
+      "name": "Th.điện Đăk Đoa",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HPG",
+      "name": "Hòa Phát",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HPH",
+      "name": "Hóa chất Hưng Phát",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HPM",
+      "name": "K.sản Hoàng Phúc",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HPO",
+      "name": "Công nghiệp Hapulico",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HPX",
+      "name": "Đầu tư Hải Phát",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HQC",
+      "name": "Địa ốc Hoàng Quân",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HRC",
+      "name": "Cao su Hòa Bình",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HSA",
+      "name": "CTCP Hestia",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HSG",
+      "name": "Tập đoàn Hoa Sen",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "HSM",
+      "name": "Dệt may Hà Nội",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IBD",
+      "name": "In Tổng hợp Bình Dương",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ICC",
+      "name": "CTCP XD C.nghiệp",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ICF",
+      "name": "Đ.tư T.mại Th.sản",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ICG",
+      "name": "Xây dựng sông Hồng",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ICI",
+      "name": "ĐT&XD Công nghiệp",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ICN",
+      "name": "Dầu Khí IDICO",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ICT",
+      "name": "Tin học Bưu điện",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IDC",
+      "name": "TCT IDICO",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IDI",
+      "name": "ĐTPT Đa Q.gia IDI",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IDJ",
+      "name": "Đầu tư IDJ Việt Nam",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IDP",
+      "name": "Sữa Quốc tế Lof",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IDV",
+      "name": "Hạ tầng Vĩnh Phúc",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IFS",
+      "name": "Thực phẩm Quốc tế",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IJC",
+      "name": "P.triển H.tầng KT",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ILA",
+      "name": "CTCP ILA",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ILB",
+      "name": "ICD Tân Cảng- Long Bình",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ILC",
+      "name": "L.động nước ngoài",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ILS",
+      "name": "Dịch vụ Quốc tế",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IME",
+      "name": "Cơ khí C.Nghiệp",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IMP",
+      "name": "Dược Imexpharm",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IN4",
+      "name": "CTCP In số 4",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "INC",
+      "name": "Tư vấn Đ.tư IDICO",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "INN",
+      "name": "Bao bì In N.nghiệp",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IPA",
+      "name": "Tập đoàn I.P.A",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IRC",
+      "name": "Cao su Công nghiệp",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ISG",
+      "name": "V.tải biển & LĐQT",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ISH",
+      "name": "Th.điện Srok PM",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IST",
+      "name": "Tân Cảng Sóng Thần",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ITA",
+      "name": "Đ.tư & CN Tân Tạo",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ITC",
+      "name": "Đ.tư K.doanh nhà",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ITD",
+      "name": "C.nghệ Tiên Phong",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ITQ",
+      "name": "TĐ Thiên Quang",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ITS",
+      "name": "T.mại DV Vinacomin",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "IVS",
+      "name": "Chứng khoán Guotai Juan",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "JOS",
+      "name": "Th.sản XK Minh Hải",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "JVC",
+      "name": "T.bị Y tế Việt Nhật",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KBC",
+      "name": "Đô thị Kinh Bắc",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KCB",
+      "name": "Luyện kim Cao Bằng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KDC",
+      "name": "Tập đoàn Kido",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KDH",
+      "name": "Nhà Khang Điền",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KDM",
+      "name": "Tập đoàn GCL",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KGM",
+      "name": "XNK Kiên GIang",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KHD",
+      "name": "K.sản Hải Dương",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KHG",
+      "name": "Tập đoàn Khải Hoàn Land",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KHP",
+      "name": "Điện lực Khánh Hòa",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KHS",
+      "name": "CTCP Kiên Hùng",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KHW",
+      "name": "C.thoát nc Kh.Hòa",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KHX",
+      "name": "KHX",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KIP",
+      "name": "K.I.P Việt Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KKC",
+      "name": "CTCP Kim khí KKC",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KLB",
+      "name": "KienLong Bank",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KMR",
+      "name": "CTCP Mirae",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KMT",
+      "name": "Kim khí Miền Trung",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KOS",
+      "name": "CTCP Kosy",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KPF",
+      "name": "T.chính Hoàng Minh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KSB",
+      "name": "K.sản Bình Dương",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KSD",
+      "name": "Xuất khẩu Hamico",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KSF",
+      "name": "CTCP Tập đoàn Sunshine",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KSQ",
+      "name": "CNC Capital VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KST",
+      "name": "CTCP KASATI",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KSV",
+      "name": "Khoáng sản TKV",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KTC",
+      "name": "T.mại Kiên Giang",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KTL",
+      "name": "Kim khí Thăng Long",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KTS",
+      "name": "CTCP Đường Kon Tum",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KTT",
+      "name": "Điện Thiên Trường",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "KVC",
+      "name": "SX XNK INOX Kim vĩ",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "L10",
+      "name": "CTCP LILAMA 10",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "L12",
+      "name": "CTCP Licogi 12",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "L14",
+      "name": "CTCP Licogi 14",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "L18",
+      "name": "Xây dựng số 18",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "L35",
+      "name": "Cơ khí Lilama",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "L40",
+      "name": "ICCO40",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "L43",
+      "name": "CTCP Lilama 45.3",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "L45",
+      "name": "Lilama 45.1",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "L61",
+      "name": "CTCP LILAMA 69-1",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "L62",
+      "name": "CTCP Lilama 69-2",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "L63",
+      "name": "Lilama 69-3",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LAF",
+      "name": "C.biến XK Long An",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LAI",
+      "name": "Long An IDICO",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LAS",
+      "name": "Supe Phốt phát LT",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LAW",
+      "name": "C.thoát nc Long An",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LBE",
+      "name": "Thương mại và Dịch vụ LVA ",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LBM",
+      "name": "VLXD Lâm Đồng",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LCD",
+      "name": "Thí nghiệm cơ điện",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LCG",
+      "name": "CÔNG TY CỔ PHẦN LIZEN",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LCM",
+      "name": "K.sản Lào Cai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LDG",
+      "name": "CTCP Đầu tư LDG",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LDP",
+      "name": "Dược Lâm Đồng",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LDW",
+      "name": "Cấp thoát nước Lâm Đồng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LEC",
+      "name": "BĐS Điện lực miền Trung",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LG9",
+      "name": "Xây lắp số 9",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LGC",
+      "name": "Cầu đường CII",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LGL",
+      "name": "Đô thị Long Giang",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LHC",
+      "name": "Th.lợi Lâm Đồng",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LHG",
+      "name": "CTCP Long Hậu",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LIC",
+      "name": "LICOGI",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LIG",
+      "name": "CTCP Licogi 13",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LIX",
+      "name": "CTCP Bột giặt Lix",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LKW",
+      "name": "Cấp nc Long Khánh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LLM",
+      "name": "LILAMA",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LM3",
+      "name": "CTCP Lilama 3",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LM7",
+      "name": "CTCP Lilama 7",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LM8",
+      "name": "CTCP Lilama 18",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LMC",
+      "name": "Khoáng sản Latca",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LMH",
+      "name": "CTCP phần quốc tế Holding",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LMI",
+      "name": "Lắp máy IDICO",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LNC",
+      "name": "CTCP Lệ Ninh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LO5",
+      "name": "CTCP Lilama 5",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LPB",
+      "name": "Ngân hàng Lộc Phát",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LPT",
+      "name": "Công ty Lập Phương Thành",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LQN",
+      "name": "LICOGI Quảng Ngãi",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LSG",
+      "name": "CTCP Bất động sản Sài Gòn VI NA",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LSS",
+      "name": "Mía đường Lam Sơn",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LTC",
+      "name": "Điện nhẹ V.thông",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LTG",
+      "name": "Tập đoàn Lộc Trời",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "LUT",
+      "name": "ĐT XD Lương Tài",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "M10",
+      "name": "Tổng CT May 10",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MA1",
+      "name": "CTCP THIẾT BỊ",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MAC",
+      "name": "Macstar Group",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MAS",
+      "name": "DV sân bay Đà Nẵng",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MBB",
+      "name": "Ngân hàng Quân đội",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MBG",
+      "name": "ĐTPT XD T.mại VN",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MBN",
+      "name": "M.trg Đ.thị B.Ninh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MBS",
+      "name": "Chứng khoán MB",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MBT",
+      "name": "Minh Bao Tin JSC",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MCC",
+      "name": "Gạch ngói cao cấp",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MCF",
+      "name": "Th.phẩm Mecofood",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MCG",
+      "name": "Năng lượng và BĐS MCG",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MCH",
+      "name": "Tiêu Dùng Masan",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MCM",
+      "name": "Giống Bò sữa Mộc Châu",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MCP",
+      "name": "Bao bì Mỹ Châu",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MDA",
+      "name": "Đô thị Đông Anh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MDC",
+      "name": "Than Mông Dương",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MDG",
+      "name": "CTCP Miền Đông",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MED",
+      "name": "Dược TW MEDIPLANTEX",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MEF",
+      "name": "CTCP MEINFA",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MEL",
+      "name": "Thép Mê Lin",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MES",
+      "name": "Cơ điện Công trình",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MFS",
+      "name": "DV K.thuật Mobifone",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MGC",
+      "name": "Địa chất mỏ - TKV",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MGG",
+      "name": "Công ty Đức Giang",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MH3",
+      "name": "Cao su Bình Long",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MIC",
+      "name": "Kỹ nghệ Quảng Nam",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MIE",
+      "name": "Máy T.bị C.nghiệp",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MIG",
+      "name": "Bảo Hiểm Quân Đội",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MKP",
+      "name": "Dược phẩm Mekophar",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MLC",
+      "name": "Đô thị Lào Cai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MML",
+      "name": "Masan MEATLife",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MPC",
+      "name": "Thủy sản Minh Phú",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MQN",
+      "name": "Đô thị Quảng Ngãi",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MRF",
+      "name": "CTCP Merufa",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MSB",
+      "name": "Ngân hàng MSB",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MSH",
+      "name": "May Sông Hồng",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MSN",
+      "name": "MASAN Group",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MSR",
+      "name": "MASAN HIGH-TECH MATERIALS",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MTA",
+      "name": "K.sản Hà Tĩnh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MTG",
+      "name": "CTCP MT GAS",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MTH",
+      "name": "Đô thị Hà Đông",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MTL",
+      "name": "Đô thị Từ Liêm",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MTP",
+      "name": "Dược Medipharco",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MTV",
+      "name": "M.trg Đ.thị V.Tàu",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MVB",
+      "name": "Mỏ Việt Bắc TKV",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MVC",
+      "name": "VLXD Bình Dương",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MVN",
+      "name": "Hàng hải Việt Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MWG",
+      "name": "Thế Giới Di Động",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "MZG",
+      "name": "CTCP MIZA",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NAB",
+      "name": "NH Nam Á",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NAC",
+      "name": "T.vấn XD Tổng hợp",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NAF",
+      "name": "CTCP Nafoods Group",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NAG",
+      "name": "Nagakawa Group",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NAP",
+      "name": "Cảng Nghệ Tĩnh",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NAS",
+      "name": "DV hàng không sân bay Việt Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NAU",
+      "name": "M.trg Đ.thị N.An",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NAV",
+      "name": "CTCP Nam Việt",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NAW",
+      "name": "Cấp nc Nghệ An",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NBE",
+      "name": "Sách T.bị M.Bắc",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NBP",
+      "name": "Nh.điện Ninh Bình",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NBW",
+      "name": "Cấp nc Nhà Bè",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NCG",
+      "name": "Tập đoàn Nova Consumer",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NCS",
+      "name": "Suất ăn HK Nội Bài",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ND2",
+      "name": "Điện miền Bắc 2",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NDP",
+      "name": "Dược phẩm 2/9",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NDW",
+      "name": "Cấp nước Nam Định",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NED",
+      "name": "Điện Tây Bắc",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NET",
+      "name": "CTCP Bột giặt Net",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NHA",
+      "name": "Đô thị Nam Hà Nội",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NHH",
+      "name": "Nhựa Hà Nội",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NHV",
+      "name": "Đầu tư NHV",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NKG",
+      "name": "Thép Nam Kim",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NLG",
+      "name": "Đầu tư Nam Long",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NLS",
+      "name": "C.thoát nc L.Sơn",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NNC",
+      "name": "CTCP Đá Núi Nhỏ",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NNT",
+      "name": "Cấp nc Ninh Thuận",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NO1",
+      "name": "CTCP Tập đoàn 911",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NOS",
+      "name": "V.tải biển P.Đông",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NQB",
+      "name": "Cấp nc Q.Bình",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NQN",
+      "name": "Nước Quảng Ninh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NRC",
+      "name": "Tập đoàn Danh Khôi",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NSC",
+      "name": "Giống cây trồng TW",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NSH",
+      "name": "Nhôm Sông Hồng",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NSL",
+      "name": "Cấp nước Sơn La",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NSS",
+      "name": "Súc Sản Đồng Nai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NST",
+      "name": "CTCP Ngân Sơn",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NT2",
+      "name": "Nhơn Trạch 2",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NTC",
+      "name": "KCN Nam Tân Uyên",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NTF",
+      "name": "Y tế Nghệ An",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NTH",
+      "name": "Thủy điện Nước trong",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NTL",
+      "name": "PT đô thị Từ Liêm",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NTP",
+      "name": "Nhựa Tiền Phong",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NTT",
+      "name": "Dệt May Nha Trang",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NTW",
+      "name": "Cấp nước Nhơn Trạch",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NUE",
+      "name": "Đô thị Nha Trang",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NVL",
+      "name": "Địa ốc Novaland",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NVP",
+      "name": "Nước Vĩnh Phúc",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NWT",
+      "name": "Vận tải Newway",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "NXT",
+      "name": "CTCP Viejoy Holdings",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "OCB",
+      "name": "Ngân hàng Phương Đông",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "OCH",
+      "name": "Khách sạn và dịch vụ OCH",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ODE",
+      "name": "CTCP Tập đoàn Truyền thông và Giải trí ODE",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "OGC",
+      "name": "Tập đoàn Đại Dương",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "OIL",
+      "name": "TCT Dầu Việt Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ONE",
+      "name": "Công nghệ ONE",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ONW",
+      "name": "DV Một thế giới",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "OPC",
+      "name": "Dược phẩm OPC",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "ORS",
+      "name": "CK Tiên Phong",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PAT",
+      "name": "Công ty Phốt pho Apatit Việt Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PBC",
+      "name": "Dược phẩm TW 1",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PBP",
+      "name": "Bao bì Dầu khí VN",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PC1",
+      "name": "Tập đoàn PC1",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PCG",
+      "name": "ĐTPT Gas Đô thị",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PDN",
+      "name": "Cảng Đồng Nai",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PDV",
+      "name": "CTCP Phương Đông Việt",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PEQ",
+      "name": "T.bị Petrolimex",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PET",
+      "name": "DV Tổng hợp D.khí",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PFL",
+      "name": "Dầu khí Đông Đô",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PGB",
+      "name": "PGBANK",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PGS",
+      "name": "Kinh doanh khí Miền Nam",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PGT",
+      "name": "PGT Holdings",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PGV",
+      "name": "Phát điện 3",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PHC",
+      "name": "Phục Hưng Holdings",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PHP",
+      "name": "Cảng Hải Phòng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PHR",
+      "name": "Cao su Phước Hòa",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PHS",
+      "name": "Chứng khoán Phú Hưng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PID",
+      "name": "Nội thất Dầu khí",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PIS",
+      "name": "PISICO Bình Định",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PJC",
+      "name": "V.tải Petro HN",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PLA",
+      "name": "Hạ tầng Xăng Dầu",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PLX",
+      "name": "Xăng dầu Việt Nam",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PMG",
+      "name": "Petro Miền Trung",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PMJ",
+      "name": "vật tư Bưu điện",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PMP",
+      "name": "Bao bì Đạm Phú Mỹ",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PMS",
+      "name": "Cơ khí Xăng dầu",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PMW",
+      "name": "Cấp nước Phú Mỹ",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PNG",
+      "name": "T.mại Phú Nhuận",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PNJ",
+      "name": "Vàng Phú Nhuận",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PNP",
+      "name": "CTCP Tân Cảng - Phú Hữu",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PPE",
+      "name": "PP Enterprise",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PPH",
+      "name": "TCTCP Phong Phú",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PPS",
+      "name": "KT Đ.lực DK VN",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PPT",
+      "name": "Petro Times",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PPY",
+      "name": "Dầu khí Phú Yên",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PRC",
+      "name": "CTCP Portserco",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PRO",
+      "name": "Procimex Việt Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PRT",
+      "name": "XNK Bình Dương",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PSI",
+      "name": "CK Dầu khí",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PSP",
+      "name": "DV D.khí Đình Vũ",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PTC",
+      "name": "Công ty Cổ phần ICAPITAL",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PTD",
+      "name": "T.mại Phúc Thịnh",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PTI",
+      "name": "Bảo hiểm bưu điện",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PTO",
+      "name": "XD C.trình Bưu Điện",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PTT",
+      "name": "D.khí Đông Dương",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PV2",
+      "name": "CTCP Đầu tư PV2",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PVG",
+      "name": "Kinh doanh LPG",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PVR",
+      "name": "Đầu tư PVR Hà Nội",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "PVY",
+      "name": "Giàn khoan D.khí",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QBS",
+      "name": "XNK Quảng Bình",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QCC",
+      "name": "ĐTPT H.tầng V.thông",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QCG",
+      "name": "Quốc Cường Gia Lai",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QHD",
+      "name": "Que hàn Việt Đức",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QHW",
+      "name": "Nước khoáng Q.Ninh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QNC",
+      "name": "Xi măng Quảng Ninh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QNP",
+      "name": "Cảng Quy Nhơn",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QNS",
+      "name": "Đường Quảng Ngãi",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QNT",
+      "name": "TƯ VẤN VÀ ĐẦU TƯ PHÁT TRIỂN QUẢNG NAM",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QNU",
+      "name": "Đô thị Quảng Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QNW",
+      "name": "C.thoát nc Q.Ngãi",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QPH",
+      "name": "Th.điện Quế Phong",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QSP",
+      "name": "Tân Cảng Quy Nhơn",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QST",
+      "name": "Sách Quảng Ninh",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QTC",
+      "name": "C.trình GTVT Q.Nam",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "QTP",
+      "name": "Nh.điện Q.Ninh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "RAL",
+      "name": "Phích Rạng Đông",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "RAT",
+      "name": "V.tải T.mại Đ.sắt",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "RBC",
+      "name": "CN & XNK Cao su",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "RCC",
+      "name": "TCT C.trình Đ.sắt",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "RCD",
+      "name": "XD - địa ốc cao su",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "RCL",
+      "name": "Địa ốc Chợ Lớn",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "RDP",
+      "name": "Rạng Đông Holding",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "REE",
+      "name": "CTCP Cơ điện lạnh",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "RGG",
+      "name": "RGG",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "RIC",
+      "name": "Quốc tế Hoàng Gia",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "RTB",
+      "name": "Cao su Tân Biên",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "RYG",
+      "name": "CTCP SX và ĐT Hoàng Gia",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "S55",
+      "name": "CTCP Sông Đà 505",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "S72",
+      "name": "CTCP Sông Đà 7.02",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "S74",
+      "name": "CTCP Sông Đà 7.04",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SAB",
+      "name": "SABECO",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SAC",
+      "name": "Xếp dỡ Cảng SG",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SAL",
+      "name": "Cứu hộ Việt Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SAM",
+      "name": "CTCP SAM HOLDINGS",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SAS",
+      "name": "DV sân bay T.S.Nhất",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SAV",
+      "name": "XNK SAVIMEX",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SBB",
+      "name": "CTCP Bia Sài Gòn Bình Tây",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SBL",
+      "name": "Bia SG Bạc Liêu",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SC5",
+      "name": "CTCP Xây dựng số 5",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SCC",
+      "name": "Thương mại Đầu tư SHB",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SCR",
+      "name": "Địa ốc Sacomreal",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SCS",
+      "name": "DV Hàng hóa SG",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SD2",
+      "name": "CTCP Sông Đà 2",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SD3",
+      "name": "CTCP Sông Đà 3",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SD4",
+      "name": "CTCP Sông Đà 4",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SD7",
+      "name": "CTCP Sông Đà 7",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SDC",
+      "name": "Tư vấn sông Đà",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SDG",
+      "name": "SADICO Cần Thơ",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SDK",
+      "name": "Cơ khí Luyện kim",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SDP",
+      "name": "CTCP SDP",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SDU",
+      "name": "Đô thị Sông Đà",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SDV",
+      "name": "DV Sonadezi",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SDY",
+      "name": "Xi măng Elecem",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SEB",
+      "name": "Đ.tư điện M.Trung",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SED",
+      "name": "Giáo dục Phg Nam",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SGD",
+      "name": "Sách Giáo dục HCM",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SGI",
+      "name": "Đầu tư SGI",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SGN",
+      "name": "Phục vụ Mặt đất SG",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SGR",
+      "name": "Địa Ốc Sài Gòn",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SHA",
+      "name": "Sơn Hà Sài Gòn",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SHB",
+      "name": "Ngân hàng SG HN",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SHE",
+      "name": "P.triển n.lượng Sơn Hà",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SHP",
+      "name": "Th.điện Miền Nam",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SHS",
+      "name": "Chứng khoán SG HN",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SIG",
+      "name": "Đầu tư T.mại Sông Đà",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SII",
+      "name": "Hạ tầng Nước SG",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SJ1",
+      "name": "N.nghiệp Hùng Hậu",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SJD",
+      "name": "Th.Điện Cần Đơn",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SJM",
+      "name": "CTCP Sông Đà 19",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SKV",
+      "name": "Nc g.khát Yến sào",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SLS",
+      "name": "Mía đường Sơn La",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SMC",
+      "name": "Đ.tư T.mại SMC",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SNC",
+      "name": "Thủy sản Năm Căn",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SP2",
+      "name": "Th.điện Sứ Pán 2",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SPC",
+      "name": "Bảo vệ thực vật SG",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SPH",
+      "name": "Thủy sản Hà Nội",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "SPI",
+      "name": "CTCP SPI",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TAB",
+      "name": "FRECO VIỆT NAM",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TAR",
+      "name": "NN C.nghệ Trung An",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TAW",
+      "name": "Cấp nc Trung An",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TBD",
+      "name": "T.bị điện Đông Anh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TBR",
+      "name": "Công ty địa ốc Tân Bình",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TCD",
+      "name": "Xây dựng TRACODI",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TCJ",
+      "name": "CTCP Tô Châu",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TCL",
+      "name": "Vận tải Tân Cảng",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TCO",
+      "name": "V.tải Duyên Hải",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TCR",
+      "name": "Gốm sứ Taicera",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TD6",
+      "name": "Than Đèo Nai-Cọc Sáu- TKV",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TDS",
+      "name": "Thép Thủ Đức",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TDT",
+      "name": "Đ.tư P.triển TDT",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TDW",
+      "name": "Cấp nc Thủ Đức",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TED",
+      "name": "Tư vấn thiết kế giao thông vận tải",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TEG",
+      "name": "Năng lượng và Bất động sản Trường Thành",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TET",
+      "name": "May mặc miền Bắc",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TGG",
+      "name": "CTCP Louis Capital",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TH1",
+      "name": "XNK Tổng hợp I VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "THB",
+      "name": "Bia Thanh Hóa",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "THD",
+      "name": "THAIHOLDINGS",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "THG",
+      "name": "ĐT XD Tiền Giang",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "THP",
+      "name": "Thủy sản Thuận Phước",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "THU",
+      "name": "M.trg Đ.thị Th.Hóa",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "THW",
+      "name": "Cấp nc Tân Hòa",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TID",
+      "name": "CTCP Tín Nghĩa",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TKU",
+      "name": "C.Nghiệp Tung Kuang",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TL4",
+      "name": "TCT XD Thủy lợi 4",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TLD",
+      "name": "Đô thị Thăng Long",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TLG",
+      "name": "Thiên Long Group",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TLH",
+      "name": "Thép Tiến Lên",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TMC",
+      "name": "T.mại XNK Thủ Đức",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TMW",
+      "name": "Gỗ Tân Mai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TN1",
+      "name": "ROX Key",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TNG",
+      "name": "Đầu tư và Thương mại TNG",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TNI",
+      "name": "Tập đoàn Thành Nam",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TOS",
+      "name": "CTCP dịch vụ biển Tân Cảng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TPC",
+      "name": "Nhựa Tân Đại Hưng",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TPP",
+      "name": "CTCP Tân Phú Việt Nam",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TR1",
+      "name": "Vận tải 1 Traco",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TRC",
+      "name": "Cao su Tây Ninh",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TRS",
+      "name": "V.tải Hàng hải",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TS3",
+      "name": "Công ty 532",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TSC",
+      "name": "N.nghiệp Cần Thơ",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TSD",
+      "name": "Trường Sơn Coecco",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TT6",
+      "name": "Tien Thinh Group",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TTD",
+      "name": "BV Tim Tâm Đức",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TTG",
+      "name": "May Thanh Trì",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TTH",
+      "name": "DV Tiến Thành",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "TTL",
+      "name": "TCT Thăng Long",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UCT",
+      "name": "Đô Thị Cần Thơ",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UDC",
+      "name": "Xây dựng UDCons",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UDJ",
+      "name": "Becamex UDJ",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UDL",
+      "name": "Đô thị & M.trg Đắk Lắk",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UEM",
+      "name": "Cơ điện Uông Bí",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UIC",
+      "name": "Nhà & Đ.thị IDICO",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UMC",
+      "name": "Đô thị Nam Định",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UNI",
+      "name": "CTCP Viễn Liên",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UPC",
+      "name": "Cây xanh Vũng Tàu",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UPCOM",
+      "name": "UPCOM",
+      "exchange": "UPCOM",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "UPCOMCOMPOSITE",
+      "name": "UPCOMCOMPOSITE",
+      "exchange": "UPCOM",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "UPCOMLCAP",
+      "name": "UPCOMLCAP",
+      "exchange": "UPCOM",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "UPCOMMCAP",
+      "name": "UPCOMMCAP",
+      "exchange": "UPCOM",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "UPCOMSCAP",
+      "name": "UPCOMSCAP",
+      "exchange": "UPCOM",
+      "type": "CHỈ SỐ"
+    },
+    {
+      "symbol": "UPH",
+      "name": "Dược phẩm TW25",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UPS",
+      "name": "UPS",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "USC",
+      "name": "USCO",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "USD",
+      "name": "Đô thị Sóc Trăng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UTT",
+      "name": "Môi trường đô thị Thanh Trì",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "UXC",
+      "name": "THỦY SẢN ÚT XI",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "V100F1Q",
+      "name": "Hợp đồng tương lai chỉ số VN100 quý gần nhất",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "V12",
+      "name": "Xây dựng số 12",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "V21",
+      "name": "CTCP Vinaconex 21",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VAF",
+      "name": "Phân lân Văn Điển",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VBB",
+      "name": "Vietbank",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VBH",
+      "name": "Điện tử Bình Hòa",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VBT",
+      "name": "VBT",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VC1",
+      "name": "CTCP xây dựng số 1",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VC2",
+      "name": "Xây dựng VINA2",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VC3",
+      "name": "TẬP ĐOÀN NAM MÊ KÔNG",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VC6",
+      "name": "Xây dựng Visicons",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VC7",
+      "name": "Công ty Cổ phần BGI",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VCE",
+      "name": "Xây lắp Môi trường",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VCI",
+      "name": "Chứng khoán Vietcap",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VCP",
+      "name": "N.lượng Vinaconex",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VCR",
+      "name": "CTCP ĐTPT du lịch ITC",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VDG",
+      "name": "Vạn Đạt Group",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VDN",
+      "name": "Vinatex Đà Nẵng",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VDP",
+      "name": "Dược phẩm Vidipha",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VDT",
+      "name": "Lưới thép Bình Tây",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VE1",
+      "name": "XD Điện VNECO 1",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VE3",
+      "name": "XD Điện VNECO 3",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VE4",
+      "name": "XD Điện VNECO 4",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VE9",
+      "name": "Xây dựng VNECO 9",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VEA",
+      "name": "Máy N.nghiệp VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VFC",
+      "name": "CTCP Vinafco",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VFR",
+      "name": "V.tải Vietfracht",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VFS",
+      "name": "CK Nhất Việt",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VGT",
+      "name": "T.đoàn Dệt May VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VHG",
+      "name": "Đầu tư Việt Trung Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VHH",
+      "name": "Thanh Dat House",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VHM",
+      "name": "VINHOMES",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VIB",
+      "name": "VIB Bank",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VIC",
+      "name": "Tập đoàn VINGROUP",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VID",
+      "name": "T.mại Viễn Đông",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VIM",
+      "name": "K.sản Viglacera",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VIN",
+      "name": "Giao nhận Kho vận ngoại thương VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VIP",
+      "name": "V.tải X.dầu VIPCO",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VIT",
+      "name": "Viglacera Tiên Sơn",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VIW",
+      "name": "TCT Môi trường VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VKC",
+      "name": "Nhựa Vĩnh Khánh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VKP",
+      "name": "CTCP Nhựa Tân Hóa",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VLC",
+      "name": "TCT Chăn nuôi VN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VLG",
+      "name": "VIMC LOGISTICS",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VLS",
+      "name": "VLS",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VMD",
+      "name": "Y Dược Vimedimex",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VMT",
+      "name": "Giao nhận Vận tải miền Trung",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "VN30F1M",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng gần nhất",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "VN30F2506",
+      "name": "Hợp đồng tương lai chỉ số VN30 tháng 06/2025",
+      "exchange": "HNX",
+      "type": "HĐ TƯƠNG LAI"
+    },
+    {
+      "symbol": "VNA",
+      "name": "V.tải VINASHIP",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "WCS",
+      "name": "Bến xe miền Tây",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "WSB",
+      "name": "Bia SG Miền Tây",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "WSS",
+      "name": "CK Phố Wall",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "WTC",
+      "name": "V.tải thủy Vinacomin",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "X20",
+      "name": "CTCP X20",
+      "exchange": "HNX",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "X26",
+      "name": "Công ty Cổ phần 26",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "X77",
+      "name": "CTCP Thành An 77",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "XDH",
+      "name": "XD dân dụng HN",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "XHC",
+      "name": "Xuân Hòa Việt Nam",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "XLV",
+      "name": "X.lắp DV Sông Đà",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "XMC",
+      "name": "Đ.tư và XD Xuân Mai",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "XMD",
+      "name": "Xuân Mai - Đạo Tú",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "XMP",
+      "name": "Thủy điện Xuân Minh",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "XPH",
+      "name": "Xà phòng Hà Nội",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "YBC",
+      "name": "X.măng K.sản Y.Bái",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "YBM",
+      "name": "K.sản CN Yên Bái",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "YEG",
+      "name": "Tập đoàn Yeah1",
+      "exchange": "HOSE",
+      "type": "CỔ PHIẾU"
+    },
+    {
+      "symbol": "YTC",
+      "name": "XNK Y tế TPHCM",
+      "exchange": "UPCOM",
+      "type": "CỔ PHIẾU"
+    }
+  ]
+}

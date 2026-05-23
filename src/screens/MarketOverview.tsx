@@ -3,10 +3,13 @@ import { motion, AnimatePresence } from 'motion/react';
 import { Search, TrendingUp, TrendingDown, X, ChevronDown } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import { useLang } from '@/src/context/LanguageContext';
+import { type Candle, type TradingDay } from '@/src/data/mockData';
 import {
-  INDICES, SCREENER_STOCKS, TRADING_HISTORY, CANDLE_DATA,
-  type Candle, type TradingDay,
-} from '@/src/data/mockData';
+  fetchIndices, fetchScreenerStocks, fetchTradingHistory, fetchCandleData,
+  fetchSymbolSearch, type IndexData,
+} from '@/src/lib/stockApi';
+import type { ScreenerStock } from '@/src/data/mockData';
+import LoadingSpinner from '@/src/components/LoadingSpinner';
 
 type Period = '1T' | '3T' | '6T' | '1N' | '3N' | 'Tất cả';
 type RightTab = 'history' | 'orderbook' | 'foreign';
@@ -94,17 +97,28 @@ function Sparkline({ history }: { history: TradingDay[] }) {
 }
 
 // ─── Stock search dropdown ────────────────────────────────────────────────────
-function StockSearch({ value, onChange }: { value: string; onChange: (s: string) => void }) {
+function StockSearch({ value, onChange, stocks }: { value: string; onChange: (s: string) => void; stocks: ScreenerStock[] }) {
   const [query, setQuery] = React.useState('');
   const [open, setOpen] = React.useState(false);
+  const [searchResults, setSearchResults] = React.useState<{ symbol: string; name: string; exchange: string }[]>([]);
   const ref = React.useRef<HTMLDivElement>(null);
 
-  const results = React.useMemo(() =>
-    SCREENER_STOCKS.filter(s =>
-      s.symbol.toLowerCase().includes(query.toLowerCase()) ||
-      s.name.toLowerCase().includes(query.toLowerCase())
-    ).slice(0, 8),
-  [query]);
+  // Search via API when query changes
+  React.useEffect(() => {
+    if (!open) return;
+    if (query.length === 0) {
+      setSearchResults(stocks.map(s => ({ symbol: s.symbol, name: s.name, exchange: s.exchange })));
+      return;
+    }
+    const timer = setTimeout(() => {
+      import('@/src/lib/stockApi').then(({ fetchSymbolSearch }) => {
+        fetchSymbolSearch(query).then(results => {
+          setSearchResults(results.map(r => ({ symbol: r.symbol, name: r.name, exchange: r.exchange })));
+        });
+      });
+    }, 300);
+    return () => clearTimeout(timer);
+  }, [query, open, stocks]);
 
   React.useEffect(() => {
     const handler = (e: MouseEvent) => { if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false); };
@@ -112,7 +126,8 @@ function StockSearch({ value, onChange }: { value: string; onChange: (s: string)
     return () => document.removeEventListener('mousedown', handler);
   }, []);
 
-  const selected = SCREENER_STOCKS.find(s => s.symbol === value);
+  const results = query.length > 0 ? searchResults : stocks.map(s => ({ symbol: s.symbol, name: s.name, exchange: s.exchange }));
+  const selected = stocks.find(s => s.symbol === value) || (searchResults.find(s => s.symbol === value));
 
   return (
     <div ref={ref} className="relative">
@@ -166,10 +181,6 @@ function StockSearch({ value, onChange }: { value: string; onChange: (s: string)
                       <div className="text-[10px]" style={{ color: 'var(--text-muted)' }}>{s.name} · {s.exchange}</div>
                     </div>
                   </div>
-                  <div className="text-right">
-                    <div className="text-xs font-mono font-bold">{s.price}</div>
-                    <div className={cn('text-[10px] font-bold', s.isUp ? 'text-bullish' : 'text-bearish')}>{s.change}</div>
-                  </div>
                 </button>
               ))}
               {results.length === 0 && (
@@ -190,9 +201,73 @@ export default function MarketOverview() {
   const [period, setPeriod] = React.useState<Period>('3T');
   const [rightTab, setRightTab] = React.useState<RightTab>('history');
 
-  const stock = SCREENER_STOCKS.find(s => s.symbol === symbol) ?? SCREENER_STOCKS[0];
-  const candles = CANDLE_DATA[symbol]?.[period] ?? CANDLE_DATA['FPT']['3T'];
-  const history = TRADING_HISTORY[symbol] ?? TRADING_HISTORY['FPT'];
+  // Real-time data states (no mock fallback - wait for API)
+  const [indices, setIndices] = React.useState<IndexData[]>([]);
+  const [screenerStocks, setScreenerStocks] = React.useState<ScreenerStock[]>([]);
+  const [candles, setCandles] = React.useState<Candle[]>([]);
+  const [history, setHistory] = React.useState<TradingDay[]>([]);
+  const [loading, setLoading] = React.useState(true);
+  const [chartLoading, setChartLoading] = React.useState(false);
+
+  // Fetch indices + stocks on mount
+  React.useEffect(() => {
+    Promise.all([
+      fetchIndices(),
+      fetchScreenerStocks(),
+    ]).then(([idxData, stockData]) => {
+      setIndices(idxData);
+      if (stockData.length > 0) setScreenerStocks(stockData);
+      setLoading(false);
+    });
+  }, []);
+
+  // Fetch candles when symbol or period changes
+  React.useEffect(() => {
+    setChartLoading(true);
+    const periodKey = period === 'Tất cả' ? '3N' : period;
+    fetchCandleData(symbol, periodKey as any).then(data => {
+      setCandles(data);
+      setChartLoading(false);
+    });
+  }, [symbol, period]);
+
+  // Fetch history when symbol changes
+  React.useEffect(() => {
+    fetchTradingHistory(symbol, 30).then(data => {
+      setHistory(data);
+    });
+  }, [symbol]);
+
+  const SCREENER_STOCKS = screenerStocks;
+  const INDICES = indices;
+
+  // Khi chọn mã mới không có trong screenerStocks, fetch giá realtime
+  const [activeStock, setActiveStock] = React.useState<ScreenerStock | null>(null);
+
+  React.useEffect(() => {
+    const found = screenerStocks.find(s => s.symbol === symbol);
+    if (found) {
+      setActiveStock(found);
+    } else {
+      // Mã mới chưa có trong danh sách → fetch giá từ API
+      import('@/src/lib/stockApi').then(({ fetchScreenerStocks: fetchSS }) => {
+        fetchSS([symbol]).then(data => {
+          if (data.length > 0) {
+            setActiveStock(data[0]);
+            // Thêm vào danh sách để lần sau không cần fetch lại
+            setScreenerStocks(prev => [...prev, ...data.filter(d => !prev.find(p => p.symbol === d.symbol))]);
+          }
+        });
+      });
+    }
+  }, [symbol, screenerStocks]);
+
+  const stock = activeStock;
+
+  if (loading || !stock) {
+    return <LoadingSpinner text={lang === 'vi' ? 'Đang tải dữ liệu thị trường...' : 'Loading market data...'} />;
+  }
+
   const isUp = stock.isUp;
   const priceNum = parseFloat(stock.price.replace(/,/g, ''));
 
@@ -228,7 +303,7 @@ export default function MarketOverview() {
           {/* Header */}
           <div className="p-4 border-b flex flex-wrap items-start gap-4" style={{ borderColor: 'var(--hairline)' }}>
             <div className="flex items-center gap-3 flex-wrap">
-              <StockSearch value={symbol} onChange={setSymbol} />
+              <StockSearch value={symbol} onChange={setSymbol} stocks={SCREENER_STOCKS} />
               <div>
                 <div className="flex items-baseline gap-2">
                   <span className="text-3xl font-bold font-mono">{stock.price}</span>

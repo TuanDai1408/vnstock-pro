@@ -3,7 +3,9 @@ import { useNavigate } from 'react-router-dom';
 import { Search, ChevronDown, Download, Bookmark, ArrowRight, X } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import { useLang } from '@/src/context/LanguageContext';
-import { SCREENER_STOCKS, type ScreenerStock } from '@/src/data/mockData';
+import { type ScreenerStock } from '@/src/data/mockData';
+import { fetchScreenerStocks, fetchAllSymbols, fetchMultipleStocks, type SymbolInfo } from '@/src/lib/stockApi';
+import LoadingSpinner from '@/src/components/LoadingSpinner';
 
 type Tab = 'all' | 'highGrowth' | 'dividends' | 'momentum';
 type Exchange = 'HOSE' | 'HNX' | 'UPCOM';
@@ -16,6 +18,90 @@ export default function Screener() {
   const [search, setSearch] = React.useState('');
   const [techSignal, setTechSignal] = React.useState('all');
   const [minScore, setMinScore] = React.useState(0);
+  const [SCREENER_STOCKS, setStocks] = React.useState<ScreenerStock[]>([]);
+  const [allSymbols, setAllSymbols] = React.useState<SymbolInfo[]>([]);
+  const [loading, setLoading] = React.useState(true);
+  const [loadingMore, setLoadingMore] = React.useState(false);
+  const [loadedCount, setLoadedCount] = React.useState(0);
+  const [totalCount, setTotalCount] = React.useState(0);
+
+  // Load all symbols first, then fetch prices in batches
+  React.useEffect(() => {
+    fetchAllSymbols().then(symbolData => {
+      // Chỉ lấy cổ phiếu (loại bỏ hợp đồng tương lai, chứng quyền...)
+      const stocks = symbolData.filter(s => s.type === 'CỔ PHIẾU');
+      setAllSymbols(stocks);
+      setTotalCount(stocks.length);
+
+      // Fetch giá cho batch đầu tiên (HOSE - phổ biến nhất)
+      const hoseSymbols = stocks.filter(s => s.exchange === 'HOSE').map(s => s.symbol);
+      const firstBatch = hoseSymbols.slice(0, 50);
+
+      setLoadingMore(true);
+      fetchScreenerStocks(firstBatch).then(data => {
+        setStocks(data);
+        setLoadedCount(data.length);
+        setLoading(false);
+        setLoadingMore(false);
+
+        // Tiếp tục load các batch còn lại ở background
+        loadRemainingBatches(hoseSymbols.slice(50), stocks);
+      });
+    });
+  }, []);
+
+  const loadRemainingBatches = async (remainingHose: string[], allStocks: SymbolInfo[]) => {
+    const batchSize = 30;
+
+    // Load phần còn lại của HOSE
+    for (let i = 0; i < remainingHose.length; i += batchSize) {
+      const batch = remainingHose.slice(i, i + batchSize);
+      const data = await fetchScreenerStocks(batch);
+      if (data.length > 0) {
+        setStocks(prev => [...prev, ...data.filter(d => !prev.find(p => p.symbol === d.symbol))]);
+        setLoadedCount(prev => prev + data.length);
+      }
+    }
+
+    // Load HNX
+    const hnxSymbols = allStocks.filter(s => s.exchange === 'HNX').map(s => s.symbol);
+    for (let i = 0; i < hnxSymbols.length; i += batchSize) {
+      const batch = hnxSymbols.slice(i, i + batchSize);
+      const data = await fetchScreenerStocks(batch);
+      if (data.length > 0) {
+        setStocks(prev => [...prev, ...data.filter(d => !prev.find(p => p.symbol === d.symbol))]);
+        setLoadedCount(prev => prev + data.length);
+      }
+    }
+
+    // Load UPCOM
+    const upcomSymbols = allStocks.filter(s => s.exchange === 'UPCOM').map(s => s.symbol);
+    for (let i = 0; i < upcomSymbols.length; i += batchSize) {
+      const batch = upcomSymbols.slice(i, i + batchSize);
+      const data = await fetchScreenerStocks(batch);
+      if (data.length > 0) {
+        setStocks(prev => [...prev, ...data.filter(d => !prev.find(p => p.symbol === d.symbol))]);
+        setLoadedCount(prev => prev + data.length);
+      }
+    }
+  };
+
+  // Search: nếu mã chưa có trong danh sách đã load, fetch thêm
+  React.useEffect(() => {
+    if (!search || search.length < 2) return;
+    const matching = allSymbols.filter(s =>
+      s.symbol.toLowerCase().includes(search.toLowerCase()) ||
+      s.name.toLowerCase().includes(search.toLowerCase())
+    ).slice(0, 20);
+    const newSymbols = matching.filter(m => !SCREENER_STOCKS.find(s => s.symbol === m.symbol)).map(m => m.symbol);
+    if (newSymbols.length > 0) {
+      setLoadingMore(true);
+      fetchScreenerStocks(newSymbols).then(data => {
+        if (data.length > 0) setStocks(prev => [...prev, ...data.filter(d => !prev.find(p => p.symbol === d.symbol))]);
+        setLoadingMore(false);
+      });
+    }
+  }, [search, allSymbols]);
 
   const toggleExchange = (ex: Exchange) => {
     setExchanges(prev => prev.includes(ex) ? prev.filter(e => e !== ex) : [...prev, ex]);
@@ -31,16 +117,20 @@ export default function Screener() {
     if (tab === 'momentum')   list = list.filter(s => s.rsi > 50 && s.macd === 'bullish');
     if (minScore > 0) list = list.filter(s => s.score >= minScore);
     return list;
-  }, [tab, exchanges, search, techSignal, minScore]);
+  }, [SCREENER_STOCKS, tab, exchanges, search, techSignal, minScore]);
 
   const tabCounts = React.useMemo(() => ({
     all: SCREENER_STOCKS.length,
     highGrowth: SCREENER_STOCKS.filter(s => s.roa > 12).length,
     dividends:  SCREENER_STOCKS.filter(s => s.dividendYield > 0).length,
     momentum:   SCREENER_STOCKS.filter(s => s.rsi > 50 && s.macd === 'bullish').length,
-  }), []);
+  }), [SCREENER_STOCKS]);
 
   const clearAll = () => { setExchanges(['HOSE']); setSearch(''); setTechSignal('all'); setMinScore(0); setTab('all'); };
+
+  if (loading) {
+    return <LoadingSpinner text={`Đang tải danh sách cổ phiếu...`} />;
+  }
 
   return (
     <div className="space-y-6 md:space-y-8 animate-in fade-in duration-500">
@@ -117,6 +207,9 @@ export default function Screener() {
           <div className="flex justify-between items-center p-4 rounded-xl border" style={{ backgroundColor: 'var(--card-bg)', borderColor: 'var(--hairline)' }}>
             <span className="text-sm font-medium" style={{ color: 'var(--text-muted)' }}>
               {t('screener', 'found')} <strong style={{ color: 'var(--fg)' }}>{filtered.length}</strong> {t('screener', 'results')}
+              {loadedCount < totalCount && (
+                <span className="ml-2 text-xs opacity-60">(đang tải thêm... {loadedCount}/{totalCount})</span>
+              )}
             </span>
             <div className="flex gap-4">
               <button className="flex items-center gap-2 hover:opacity-80 transition-opacity" style={{ color: 'var(--text-muted)' }}>

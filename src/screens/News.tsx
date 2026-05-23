@@ -3,7 +3,9 @@ import { motion, AnimatePresence } from 'motion/react';
 import { Clock, Tag, ExternalLink, ArrowLeft, Share2, Bookmark } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import { useLang } from '@/src/context/LanguageContext';
-import { NEWS_ITEMS } from '@/src/data/mockData';
+import { fetchNews } from '@/src/lib/newsApi';
+import type { NewsItem } from '@/src/types';
+import LoadingSpinner from '@/src/components/LoadingSpinner';
 
 const CATEGORIES = ['Tất cả', 'Thị trường', 'Doanh nghiệp', 'Vĩ mô', 'Trái phiếu'];
 
@@ -11,6 +13,19 @@ export default function News() {
   const { lang } = useLang();
   const [activeCategory, setActiveCategory] = React.useState('Tất cả');
   const [selectedNewsId, setSelectedNewsId] = React.useState<string | null>(null);
+  const [NEWS_ITEMS, setNewsItems] = React.useState<NewsItem[]>([]);
+  const [loading, setLoading] = React.useState(true);
+
+  React.useEffect(() => {
+    fetchNews().then(data => {
+      setNewsItems(data);
+      setLoading(false);
+    });
+  }, []);
+
+  if (loading) {
+    return <LoadingSpinner text={lang === 'vi' ? 'Đang tải tin tức thị trường...' : 'Loading market news...'} />;
+  }
 
   const filtered = activeCategory === 'Tất cả'
     ? NEWS_ITEMS
